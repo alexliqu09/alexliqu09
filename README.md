@@ -1,57 +1,59 @@
-# Hello, Alexander Lique is Here! ٩(◕‿◕)۶
-
+# Alexander L. Lique Lamas
  
-## 🧑🏽 I'm just a student of Computer Science and Deep Learning enthusiast.
-<em> 
-
-I want to keep learning more and more about Artificial Intelligence and be able to create models that can help the world , in addition , I love programming and learning more and more about this field.</em>
-
-You can see my cv here: [cv](src/resume_Alex_cv.pdf)
-
-<img align="right" height="auto" width="200" src="https://github.com/alexliqu09/alexliqu09/blob/main/src/avatar.png"/>
-
-
-## 🧰 Languages and Tools:
-
-<p align="center">
-<img src="https://upload.wikimedia.org/wikipedia/commons/1/18/ISO_C%2B%2B_Logo.svg" alt="Python" height="40" style="vertical-align:top; margin:4px">
-<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png" alt="Python" height="40" style="vertical-align:top; margin:4px">
-<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" alt="Javascript" height="40" style="vertical-align:top; margin:4px">
-<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png" alt="VS Code" height="40" style="vertical-align:top; margin:4px">
-<img src="https://www.vectorlogo.zone/logos/java/java-ar21.svg" alt="VS Code" height="40" style="vertical-align:top; margin:4px">
-<img src="https://www.vectorlogo.zone/logos/jupyter/jupyter-icon.svg" alt="VS Code" height="40" style="vertical-align:top; margin:4px">
-<img src="https://www.vectorlogo.zone/logos/postgresql/postgresql-icon.svg" alt="VS Code" height="40" style="vertical-align:top; margin:4px">
-<img src="https://upload.wikimedia.org/wikipedia/commons/3/31/NumPy_logo_2020.svg" alt="torch" height="40" style="vertical-align:top; margin:4px">
-<img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="torch" height="40" style="vertical-align:top; margin:4px">
-</p>
-
-##  📚 My Projects 
-
-* AI projetcs: <a href="https://github.com/alexliqu09/alexliqu09/blob/main/ai.md">🤖</a>
-* Security projects: <a href="https://github.com/alexliqu09/alexliqu09/blob/main/cibersecurity.md">🔑</a>
-* web projects: <a href="https://github.com/alexliqu09/alexliqu09/blob/main/web.md">🌍</a>
-* Tutorial projects: <a href="https://github.com/alexliqu09/alexliqu09/blob/main/tutorials.md">📒 </a>
-##  ⚡ Github Stats 
-<p>
-<div align="center">
-
-<a href="#user-30538313-pinned-items-reorder-form">
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=alexliqu09&bg_color=30,e96443,904e95&title_color=fff&text_color=fff) 
-
-</a>
-</div>
-</p>
-
-## 📱 Connect with me
-
-<p align="center">
-<a href="https://www.linkedin.com/in/alexander-leonardo-lique-lamas-47b8361a1/" target="blank">
-<img align="center" width="30px" alt="Alexander's LinkedIn" src="https://www.vectorlogo.zone/logos/linkedin/linkedin-icon.svg"/></a> &nbsp; &nbsp;
-<a href="https://twitter.com/lique_alex" target="blank">
-<img align="center" width="30px" alt="Alexander's Twitter" src="https://www.vectorlogo.zone/logos/twitter/twitter-official.svg"/></a> &nbsp; &nbsp;
-<a href="https://www.facebook.com/alexanderleonardo.liquelamas.52" target="blank">
-<img align="center" width="30px" alt="Alexander's Twitter" src="https://www.vectorlogo.zone/logos/facebook/facebook-official.svg"/></a> &nbsp; &nbsp;
-<a href="https://mail.google.com/mail/u/0/?view=cm&fs=1&tf=1&source=mailto&to=alexander.lique.l@uni.pe" target="blank">
-<img align="center" width="30px" alt="Alexander's Twitter" src="https://www.vectorlogo.zone/logos/gmail/gmail-tile.svg"/></a> &nbsp; &nbsp;
-<img align="center" width="30px" alt="Alexander's Twitter" src="https://www.vectorlogo.zone/logos/reddit/reddit-tile.svg"/></a> &nbsp; &nbsp;
+**AI Researcher at ICA, PUC-Rio | Assistant Professor at CCEC PUC-Rio | Master's student in Computational Intelligence**
+ 
+I develop machine learning solutions for the oil and gas industry, in collaboration with Petrobras. My research covers computer vision, time series and quantum machine learning, with applications to Earth observation and remote sensing. I am a student member of IEEE GRSS.
+ 
+[Curriculum vitae](src/resume_Alex_cv.pdf) · [LinkedIn](https://www.linkedin.com/in/alexander-leonardo-lique-lamas-47b8361a1/) · [ORCID](https://orcid.org/0000-0002-6132-3597) · [Email](mailto:alexliquelamas@gmail.com)
+ 
+## Current research
+ 
+- **Quantum machine learning for anomaly detection.** Hybrid quantum-classical models for multivariate time series from petroleum sensors, evaluated against classical architectures.
+- **Foundation models for structural damage classification.** Vision models for identifying seismic damage in the PEER Hub ImageNet (Φ-Net) dataset, in collaboration with civil and structural engineers.
+ 
+## Publications and presentations
+ 
+- **Hyperparameter Optimization for Pre-Columbian Artifact Classification.** WAIMLAp 2026, Lima, Peru. Oral presentation; to be published by Springer.
+- **Anomaly Detection in Multivariate Time Series from Sensor Data in Oil Production.** IEEE LACCI 2026, Lima, Peru. Conference paper.
+- **Semantic Segmentation of Soccer Fields Using a Hybrid Quantum U-Net.** Quantum Computing for Earth Observation Symposium 2026 (IEEE GRSS QUEST), Benevento, Italy. Poster. Performance comparable to a classical U-Net with 28.9% fewer trainable parameters.
+- **Artificial Intelligence in the Mapping and Determination of CO2 Content in Exploratory Areas.** X GEOQUANTI 2025, Balneário Camboriú, Brazil. Co-author; published in the proceedings.
+ 
+## Experience
+ 
+| Period | Position | Institution |
+| --- | --- | --- |
+| Mar. 2026 – Present | Assistant Professor, postgraduate and extension courses in machine learning and deep learning | CCEC PUC-Rio |
+| Jul. 2024 – Present | Researcher, data science and AI | ICA, PUC-Rio |
+| Jun. 2023 – Oct. 2023 | Machine Learning Engineer | IMPACTO AI |
+| Oct. 2022 – Apr. 2023 | Software Developer | Ganemo |
+| Aug. 2022 – Apr. 2023 | Software Developer (freelance) | Smart City Lab, CTIC-UNI |
+ 
+## Education
+ 
+- **Master's in Decision Support Methods (Computational Intelligence)**, PUC-Rio, Brazil. 2025 – Present. Full tuition waiver.
+- **Advanced School, HerIT4Future Project**, Università degli Studi di Pavia, Italy. 2025 – 2026. Deep learning and quantum machine learning for Earth observation.
+- **Bachelor's in Computer Science**, Universidad Nacional de Ingeniería, Peru. 2019 – 2024. Top third of the faculty.
+ 
+## Awards and grants
+ 
+- IEEE GRSS Travel Grant, Quantum Computing for Earth Observation Symposium, Italy (2026)
+- IEEE GRSS-sponsored Spring School, Gulich Institute, CONAE–UNC, Argentina (2026)
+- Summer Program grant, FGV EMAp, Brazil (2024), one of 10 Latin American students selected
+ 
+## Technical skills
+ 
+| Area | Tools |
+| --- | --- |
+| Machine learning | PyTorch, JAX, scikit-learn, Hugging Face |
+| Quantum computing | PennyLane, Qiskit |
+| Language models | RAG, LangChain, LlamaIndex, FAISS |
+| Data and MLOps | Apache Spark, Airflow, PostgreSQL, Docker, MLflow, Weights & Biases, DVC |
+| High-performance computing | CUDA, Slurm, distributed training |
+ 
+## Repositories
+ 
+- [Sentiment Analysis on Amazon Reviews](https://github.com/alexliqu09/Sentiment-Analysis-on-Amazon-Reviews): fine-tuning of Spanish and multilingual BERT on reviews in Spanish
+- More projects: [Artificial intelligence](ai.md) · [Cybersecurity](cibersecurity.md) · [Web development](web.md) · [Tutorials](tutorials.md)
+ 
+I am open to research collaborations in computer vision, quantum machine learning and Earth observation.
+ 
